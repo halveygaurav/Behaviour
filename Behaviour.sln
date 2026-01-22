@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Behaviour", "Behaviour\Behaviour.csproj", "{8088B7AF-B991-411B-84A8-F9186B813248}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BehaviourClient", "BehaviourClient\BehaviourClient.csproj", "{32BBDAA5-4B43-4663-BFDB-7012AF1342DB}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8088B7AF-B991-411B-84A8-F9186B813248} = {8088B7AF-B991-411B-84A8-F9186B813248}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfCoreServiceBehavior", "WcfCoreServiceBehavior\WcfCoreServiceBehavior.csproj", "{AB9A8598-665C-4A69-A270-7B64D5198E0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8088B7AF-B991-411B-84A8-F9186B813248}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8088B7AF-B991-411B-84A8-F9186B813248}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8088B7AF-B991-411B-84A8-F9186B813248}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8088B7AF-B991-411B-84A8-F9186B813248}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32BBDAA5-4B43-4663-BFDB-7012AF1342DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32BBDAA5-4B43-4663-BFDB-7012AF1342DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32BBDAA5-4B43-4663-BFDB-7012AF1342DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32BBDAA5-4B43-4663-BFDB-7012AF1342DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB9A8598-665C-4A69-A270-7B64D5198E0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB9A8598-665C-4A69-A270-7B64D5198E0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB9A8598-665C-4A69-A270-7B64D5198E0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB9A8598-665C-4A69-A270-7B64D5198E0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3828F29-2702-4125-8CA2-1F151A96733E}
+	EndGlobalSection
+EndGlobal
